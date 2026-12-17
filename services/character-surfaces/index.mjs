@@ -1,5 +1,6 @@
 // Node-only surface adapter. Companion selects the sources, staging paths and
 // interpreter. No paths, commands or texture metadata come from a project.
+import {createHash} from 'node:crypto'
 import {lstat,mkdtemp,open,readFile,rm,unlink} from 'node:fs/promises'
 import {tmpdir} from 'node:os'
 import {basename,isAbsolute,join} from 'node:path'
@@ -61,9 +62,25 @@ export async function convertSurfaces({sources,outputs,signal,progress=()=>{}}){
     // Check the entire batch before publishing any output. Never overwrite
     // an existing file, even if the staging path changed during conversion.
     const buffers=[]
+    const headPrefix='Runtime/epic/head-material/'
+    const headFiles=new Map()
     for(const [i,key] of recipe.outputs.entries()){
-      const data=await readFile(join(cwd,String(i)),{signal})
-      buffers.push(verifiedOutput(key,data))
+      let data=await readFile(join(cwd,String(i)),{signal})
+      if(key==='Tables/portrait/head-textures.json'){
+        const inventory=JSON.parse(data.toString('utf8'))
+        for(const [name,entry] of Object.entries(inventory)){
+          const png=headFiles.get(name)
+          if(png){
+            entry.bytes=png.length
+            entry.sha256=createHash('sha256').update(png).digest('hex')
+          }
+        }
+        data=Buffer.from(JSON.stringify(inventory,null,2)+'\n')
+      }
+      const verified=verifiedOutput(key,data)
+      if(key.startsWith(headPrefix)&&key.endsWith('.png'))
+        headFiles.set(key.slice(headPrefix.length,-4),verified)
+      buffers.push(verified)
     }
     const created=[]
     try{

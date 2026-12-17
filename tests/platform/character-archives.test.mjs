@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import {execFileSync} from 'node:child_process'
 import {test} from 'node:test'
-import {gzipSync,gunzipSync} from 'node:zlib'
+import {crc32,deflateSync,gzipSync,gunzipSync,inflateSync} from 'node:zlib'
 import {SetupError} from '../../services/character-download.mjs'
 import {checkPython} from '../../services/character-head/index.mjs'
 import {motionParts} from '../../services/character-motion/index.mjs'
-import {packArchive,repackArchive} from '../../services/character-tools/archive.mjs'
+import {packArchive,packPng,repackArchive} from '../../services/character-tools/archive.mjs'
 import {pythonFailure,verifiedOutput} from '../../services/character-tools/results.mjs'
 
 test('motion uses fixed XYZ composition, signed zeros and continuous rotations without SciPy',async t=>{
@@ -58,6 +58,42 @@ test('repacking normalizes the container only and never accepts a substitute mod
   assert.deepEqual(repackArchive(solver,table(other)),table(packArchive(raw,9)))
   assert.throws(()=>verifiedOutput(solver,table(other)),SetupError)
   assert.equal(repackArchive('Runtime/motion/Idle.fmo',other),undefined)
+})
+
+test('PNG repacking normalizes IDAT compression only and rejects malformed or substitute PNGs',()=>{
+  const sig=Buffer.from([137,80,78,71,13,10,26,10])
+  const chunk=(type,data)=>{
+    const out=Buffer.alloc(12+data.length)
+    out.writeUInt32BE(data.length,0)
+    out.write(type,4,4,'ascii')
+    data.copy(out,8)
+    out.writeUInt32BE(crc32(out.subarray(4,8+data.length))>>>0,8+data.length)
+    return out
+  }
+  const ihdr=Buffer.alloc(13)
+  ihdr.writeUInt32BE(4,0)
+  ihdr.writeUInt32BE(4,4)
+  ihdr[8]=8;ihdr[9]=6 // 8-bit RGBA
+  const raw=Buffer.alloc(4*(1+4*4),7)
+  for(let y=0;y<4;y++)raw[y*(1+16)]=0
+  const zlib1=deflateSync(raw,{level:1})
+  const zlib9=deflateSync(raw,{level:9})
+  const pngA=Buffer.concat([sig,chunk('IHDR',ihdr),chunk('IDAT',zlib1.subarray(0,8)),chunk('IDAT',zlib1.subarray(8)),chunk('IEND',Buffer.alloc(0))])
+  const pngB=Buffer.concat([sig,chunk('IHDR',ihdr),chunk('IDAT',zlib9),chunk('IEND',Buffer.alloc(0))])
+  for(const [key,level] of [['Runtime/epic/eyes/picker.png',6],['Runtime/epic/head-material/albedo.png',5]]){
+    const canonicalA=repackArchive(key,pngA)
+    const canonicalB=repackArchive(key,pngB)
+    assert.deepEqual(canonicalA,canonicalB)
+    assert.deepEqual(canonicalA,packPng(pngA,level))
+    const len=canonicalA.readUInt32BE(33)
+    assert.equal(canonicalA.toString('ascii',37,41),'IDAT')
+    assert.equal(canonicalA.readUInt32BE(41+len),crc32(canonicalA.subarray(37,41+len))>>>0)
+    assert.deepEqual(inflateSync(canonicalA.subarray(41,41+len)),raw)
+    assert.throws(()=>verifiedOutput(key,pngA),SetupError)
+  }
+  assert.equal(repackArchive('Addons/textiles/denim.png',pngA),undefined)
+  assert.equal(packPng(pngA.subarray(0,20),6),undefined)
+  assert.equal(packPng(Buffer.concat([pngA,Buffer.from([0])]),6),undefined)
 })
 
 test('motion failures distinguish size, raw content and process errors without exposing paths',()=>{

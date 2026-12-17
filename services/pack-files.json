@@ -111,8 +111,12 @@
   },
   "Runtime/epic/eyes/picker.png": {
     "group": "character",
-    "bytes": 74024,
-    "sha256": "470dd194e9f8706391a2728741426d629b238935c9186526c1b1ef2b27fa3657"
+    "bytes": 74620,
+    "sha256": "601c2c69e0305b3c01e6c98001077846b664182393624f16af4f1acb2b5b3685",
+    "legacy": {
+      "bytes": 74024,
+      "sha256": "470dd194e9f8706391a2728741426d629b238935c9186526c1b1ef2b27fa3657"
+    }
   },
   "Runtime/epic/eyes/preset-01.webp": {
     "group": "character",
@@ -181,8 +185,12 @@
   },
   "Runtime/epic/eyes/tear-normal.png": {
     "group": "character",
-    "bytes": 1227572,
-    "sha256": "35d8978d1e8bb3a1da5e6cc744039675f1cc92825087fad625401483f14fb708"
+    "bytes": 1227389,
+    "sha256": "2b6d6377592ad067f362c2720a8ad51ad41211f2e52428123eba102b6fa4c7be",
+    "legacy": {
+      "bytes": 1227572,
+      "sha256": "35d8978d1e8bb3a1da5e6cc744039675f1cc92825087fad625401483f14fb708"
+    }
   },
   "Runtime/epic/form-v1.bin": {
     "group": "character",
@@ -195,93 +203,165 @@
   },
   "Runtime/epic/head-material/LongCurl-preview.png": {
     "group": "character",
-    "bytes": 100586,
-    "sha256": "c102c31fb0621a591b3b584acba73f7d0cf426ce6abc113556321ee6219ee921"
+    "bytes": 100394,
+    "sha256": "fbed7dc25e63159b9c1b4bc50998235bfd552882e2074cb736e121e1dae64a17",
+    "legacy": {
+      "bytes": 100586,
+      "sha256": "c102c31fb0621a591b3b584acba73f7d0cf426ce6abc113556321ee6219ee921"
+    }
   },
   "Runtime/epic/head-material/LongCurl.png": {
     "group": "character",
-    "bytes": 392396,
-    "sha256": "48f0c7058614724e9a44672654092966c57add5766952887d4d29435f3d7b2cb"
+    "bytes": 401456,
+    "sha256": "8693a0846e6f2675b6b8766ff169f03bb4a595ba6f695c603ddb8e8c6812bd83",
+    "legacy": {
+      "bytes": 392396,
+      "sha256": "48f0c7058614724e9a44672654092966c57add5766952887d4d29435f3d7b2cb"
+    }
   },
   "Runtime/epic/head-material/LongSlightCurl-preview.png": {
     "group": "character",
-    "bytes": 83097,
-    "sha256": "470e0d7e7137cb3c29b5497e9014af05dee4dcb59cad5b2af93804c0792f7ced"
+    "bytes": 84373,
+    "sha256": "ac3e241564341ecf6ff4480d8714f5adebca4dfe3010f2f90024029ff701b104",
+    "legacy": {
+      "bytes": 83097,
+      "sha256": "470e0d7e7137cb3c29b5497e9014af05dee4dcb59cad5b2af93804c0792f7ced"
+    }
   },
   "Runtime/epic/head-material/LongSlightCurl.png": {
     "group": "character",
-    "bytes": 391247,
-    "sha256": "4bdeef1d669412c3755315dd0a08507cc7377109400715f7417b7bacc8eaf049"
+    "bytes": 398180,
+    "sha256": "51fb4b6c95c04ed8d5b7e64f04d4383e69cd0d3da83639f4d9bfb62b3d6278c8",
+    "legacy": {
+      "bytes": 391247,
+      "sha256": "4bdeef1d669412c3755315dd0a08507cc7377109400715f7417b7bacc8eaf049"
+    }
   },
   "Runtime/epic/head-material/LongThickCurl-preview.png": {
     "group": "character",
-    "bytes": 96528,
-    "sha256": "d01bf717bd95cc662d34b0a4cc9ce89c5dcacbd2a721ae4e76a7c4f90ac509de"
+    "bytes": 96787,
+    "sha256": "06b7ec820a7b5490f6f368d18dae3eacdf0d20d8607d8cb5d7463c16bb16edbe",
+    "legacy": {
+      "bytes": 96528,
+      "sha256": "d01bf717bd95cc662d34b0a4cc9ce89c5dcacbd2a721ae4e76a7c4f90ac509de"
+    }
   },
   "Runtime/epic/head-material/LongThickCurl.png": {
     "group": "character",
-    "bytes": 282319,
-    "sha256": "93d25fb4043b4ad1d5ec8fe732ba0f06a52fd99ce2d7f17bc6f199a2b80ed892"
+    "bytes": 290850,
+    "sha256": "cb95951feb8ca54c006426901d67e0f48a404697357100651ec20bbb3313bf0e",
+    "legacy": {
+      "bytes": 282319,
+      "sha256": "93d25fb4043b4ad1d5ec8fe732ba0f06a52fd99ce2d7f17bc6f199a2b80ed892"
+    }
   },
   "Runtime/epic/head-material/ShortFine-preview.png": {
     "group": "character",
-    "bytes": 72413,
-    "sha256": "277b25aca409870ee85d79b117c4b0d7ea3b19a5d76bd6bd52c69791a043f20e"
+    "bytes": 73795,
+    "sha256": "29f67216ed3615a6ef0bd90cef28c7ff44e217cde6ce6963952d5ac46886c93b",
+    "legacy": {
+      "bytes": 72413,
+      "sha256": "277b25aca409870ee85d79b117c4b0d7ea3b19a5d76bd6bd52c69791a043f20e"
+    }
   },
   "Runtime/epic/head-material/ShortFine.png": {
     "group": "character",
-    "bytes": 293745,
-    "sha256": "8f5ff589c6ad2fe3eabef9f26adb6f1890b0c74dd6f321f034abc32dd39436de"
+    "bytes": 300380,
+    "sha256": "a48d20f858f7e8aeb69ecedeb4f0e6a0d3b09ff7490a03e62d2e0404d2058e98",
+    "legacy": {
+      "bytes": 293745,
+      "sha256": "8f5ff589c6ad2fe3eabef9f26adb6f1890b0c74dd6f321f034abc32dd39436de"
+    }
   },
   "Runtime/epic/head-material/ShortSparse-preview.png": {
     "group": "character",
-    "bytes": 71422,
-    "sha256": "6881e5b7a611cace14c8de5d0eacfc754da0a919c0a30bd0b753366efdfc1dd7"
+    "bytes": 72868,
+    "sha256": "4ff72efdbac026d16822c09b7603558d271a020faf3bff78558b05caa924873e",
+    "legacy": {
+      "bytes": 71422,
+      "sha256": "6881e5b7a611cace14c8de5d0eacfc754da0a919c0a30bd0b753366efdfc1dd7"
+    }
   },
   "Runtime/epic/head-material/ShortSparse.png": {
     "group": "character",
-    "bytes": 278080,
-    "sha256": "532692ec3fa1585933b580fe61b36a879477ff5482a0ae0ca8c36e866d801d2a"
+    "bytes": 281442,
+    "sha256": "54db70b488277878fd84a09b153d79cde7f629dd8a63762f1b10cdb6886ef698",
+    "legacy": {
+      "bytes": 278080,
+      "sha256": "532692ec3fa1585933b580fe61b36a879477ff5482a0ae0ca8c36e866d801d2a"
+    }
   },
   "Runtime/epic/head-material/ShortThin-preview.png": {
     "group": "character",
-    "bytes": 82704,
-    "sha256": "a7e071e53cc89f8daa45833f0210b2086e3226e40f66d94764409bef8f95763d"
+    "bytes": 84035,
+    "sha256": "ed2f4c39e7115e82b964549d94b8f85b0df1cc94b6d06a0edad8157f6819fd4a",
+    "legacy": {
+      "bytes": 82704,
+      "sha256": "a7e071e53cc89f8daa45833f0210b2086e3226e40f66d94764409bef8f95763d"
+    }
   },
   "Runtime/epic/head-material/ShortThin.png": {
     "group": "character",
-    "bytes": 306445,
-    "sha256": "c138237a010cdb59e4de1897b39eeaf63d12cbda6dd04ffeb6de5fb32d9244c3"
+    "bytes": 311956,
+    "sha256": "ebc271dfed9f6ca231190e395a77b52a692b89db571d4ebf614337cb3b1bd980",
+    "legacy": {
+      "bytes": 306445,
+      "sha256": "c138237a010cdb59e4de1897b39eeaf63d12cbda6dd04ffeb6de5fb32d9244c3"
+    }
   },
   "Runtime/epic/head-material/albedo.png": {
     "group": "character",
-    "bytes": 3887157,
-    "sha256": "aa7bc27c65720259cf0e20a58b04528fc8aa04297067d447024f40ed592d0edd"
+    "bytes": 3967135,
+    "sha256": "96eda1e5883f2527bba611730b2afa87f6c32509846a805aad12d7a696b4565d",
+    "legacy": {
+      "bytes": 3887157,
+      "sha256": "aa7bc27c65720259cf0e20a58b04528fc8aa04297067d447024f40ed592d0edd"
+    }
   },
   "Runtime/epic/head-material/detail.png": {
     "group": "character",
-    "bytes": 8395887,
-    "sha256": "72ba4d770412801c9e7857b845378e4e457623efaa86581fefbc4e8b4cbd1e3c"
+    "bytes": 8600098,
+    "sha256": "ebff07b04a7b9dfd73adb8d9d8bd693541a2daccabcbd62fea53b85bda5fb1c6",
+    "legacy": {
+      "bytes": 8395887,
+      "sha256": "72ba4d770412801c9e7857b845378e4e457623efaa86581fefbc4e8b4cbd1e3c"
+    }
   },
   "Runtime/epic/head-material/hair.png": {
     "group": "character",
-    "bytes": 15785,
-    "sha256": "cba2257fb8d6ae30cc11b1c9fcf0d7355a8e7881299fa621eb554f40fe9e9ab3"
+    "bytes": 16909,
+    "sha256": "4214ee17cf4fd2c415c69368ce3f5d0bba56d511526e6bbaab7226366c4b96ca",
+    "legacy": {
+      "bytes": 15785,
+      "sha256": "cba2257fb8d6ae30cc11b1c9fcf0d7355a8e7881299fa621eb554f40fe9e9ab3"
+    }
   },
   "Runtime/epic/head-material/structure.png": {
     "group": "character",
-    "bytes": 1756411,
-    "sha256": "5704da4b483a7286034070a298250f6003856871ea81ef0f9e09f4c28f4dc530"
+    "bytes": 1839504,
+    "sha256": "b6fa99e93aa8f045e622288999e82bc1343058b59384a01782ef0b2171f347d4",
+    "legacy": {
+      "bytes": 1756411,
+      "sha256": "5704da4b483a7286034070a298250f6003856871ea81ef0f9e09f4c28f4dc530"
+    }
   },
   "Runtime/epic/head-material/surface.png": {
     "group": "character",
-    "bytes": 351919,
-    "sha256": "e7dcc49508197330a62d535e2ea99c3e5507314c070f5018a7a758da2b077d94"
+    "bytes": 368347,
+    "sha256": "9365bed7a231fbb8a30512ef73cab190909de0be538e8cbd3ca4d984b3260ba4",
+    "legacy": {
+      "bytes": 351919,
+      "sha256": "e7dcc49508197330a62d535e2ea99c3e5507314c070f5018a7a758da2b077d94"
+    }
   },
   "Runtime/epic/head-material/teeth.png": {
     "group": "character",
-    "bytes": 79351,
-    "sha256": "5fe1dd983f9086e0438e5f0c1d3a1727211cbb84b96944279043c41c46e3b7e5"
+    "bytes": 79654,
+    "sha256": "1674da70eb7ae5dd2a67712780461553a9b378bb526d9bc19814666924b034d3",
+    "legacy": {
+      "bytes": 79351,
+      "sha256": "5fe1dd983f9086e0438e5f0c1d3a1727211cbb84b96944279043c41c46e3b7e5"
+    }
   },
   "Runtime/epic/makeup/Angled.bin": {
     "group": "character",
@@ -594,7 +674,11 @@
   "Tables/portrait/head-textures.json": {
     "group": "character",
     "bytes": 4660,
-    "sha256": "b3b85c11ad58274a0870db23e0ec6d8a84f90d74b05f73ad17640e611a4ec30c"
+    "sha256": "61356c634cc6b188173e7c104501fdc6c1419121fe01c55b41a0308556d20a83",
+    "legacy": {
+      "bytes": 4660,
+      "sha256": "b3b85c11ad58274a0870db23e0ec6d8a84f90d74b05f73ad17640e611a4ec30c"
+    }
   },
   "Tables/posing/solver-data.js": {
     "group": "character",
